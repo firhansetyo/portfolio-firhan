@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firhan Setyo Pambudi | Data Analyst & Data Miner</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="parallax-bg" id="parallax-bg"></div>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <header class="hero stagger-anim">
+            <h1 class="title">Firhan Setyo Pambudi</h1>
+            <p class="subtitle">Data Analyst & Data Miner</p>
+            <p class="tagline">Translating raw data into strategic business intelligence.</p>
+        </header>
+
+        <!-- Bento Grid Main -->
+        <section class="bento-grid section-mb">
+
+            <!-- About Card -->
+            <div class="bento-card bento-large reveal-anim delay-1">
+                <div class="card-content">
+                    <h2>About Me</h2>
+                    <p>Experienced in data management and analysis with a background in healthcare programs, research
+                        support, and operational systems.</p>
+                    <p>Skilled in handling large datasets, data validation, reporting, and automation using Excel, SQL,
+                        and Python.</p>
+                    <p class="highlight mt-auto">Strong analytical mindset with good communication skills and the
+                        ability to translate data into meaningful insights.</p>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+
+            <!-- Key Stats -->
+            <div class="bento-card bento-tall reveal-anim delay-2 stat-card">
+                <div class="card-content">
+                    <h2>Key Stats</h2>
+                    <div class="stat-grid">
+                        <div class="stat-item">
+                            <span class="stat-num">100+</span>
+                            <span class="stat-label">Datasets Processed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">200+</span>
+                            <span class="stat-label">BI Reports Delivered</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">99.5%</span>
+                            <span class="stat-label">Data Accuracy</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">500M</span>
+                            <span class="stat-label">IDR Operational Savings</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+
+            <!-- Skills -->
+            <div class="bento-card bento-wide reveal-anim delay-3">
+                <div class="card-content">
+                    <h2>Skills & Tools</h2>
+                    <div class="skills-wrapper">
+                        <div class="chart-container"
+                            style="position: relative; height:200px; width:100%; display: flex; justify-content: center;">
+                            <canvas id="skillsChart"></canvas>
+                        </div>
+                        <div>
+                            <h3>Analysis & Tech</h3>
+                            <ul class="pill-list">
+                                <li>SQL</li>
+                                <li>Python</li>
+                                <li>Statistical Modeling</li>
+                                <li>A/B Testing</li>
+                                <li>Data Structuring</li>
+                                <li>EDA</li>
+                            </ul>
+                            <h3 class="mt-sm">Tools</h3>
+                            <ul class="pill-list">
+                                <li>Tableau</li>
+                                <li>Power BI</li>
+                                <li>Google Data Studio</li>
+                                <li>Excel</li>
+                                <li>Google Sheets</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+
+            <!-- Contact -->
+            <div class="bento-card bento-small reveal-anim delay-4">
+                <div class="card-content">
+                    <h2>Connect</h2>
+                    <div class="links">
+                        <a href="https://www.linkedin.com/in/firhansetyo/" target="_blank" class="btn">LinkedIn ↗</a>
+                        <a href="https://github.com/firhansetyo" target="_blank" class="btn">GitHub ↗</a>
+                        <a href="mailto:firhansetyo@gmail.com" class="btn btn-outline">Email ↗</a>
+                    </div>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <h2 class="section-title reveal-anim">Projects</h2>
+        <section class="bento-grid section-mb">
+            <!-- Project 1 -->
+            <div class="bento-card bento-col-4 reveal-anim delay-1 project-card" style="cursor: pointer;"
+                 data-title="Global Sales Intelligence"
+                 data-badge="Business Intelligence"
+                 data-problem="Manual weekly sales reporting was inefficient, requiring 8 hours of labor per cycle."
+                 data-solution="Architected an automated data pipeline from MySQL to Tableau for real-time visualization."
+                 data-results="&lt;ul&gt;&lt;li&gt;Saved the administrative team 32 work-hours per month.&lt;/li&gt;&lt;li&gt;Enabled early detection of declining sales trends in specific regions.&lt;/li&gt;&lt;li&gt;Boosted inventory forecasting accuracy by 20%.&lt;/li&gt;&lt;/ul&gt;">
+                <div class="card-content">
+                    <span class="badge">Business Intelligence</span>
+                    <h3>Global Sales Intelligence</h3>
+                    <p class="mt-sm text-sm">Automated data pipeline from MySQL to Tableau for real-time visualization.
+                    </p>
+                    <ul class="result-list mt-auto text-sm">
+                        <li>✓ Saved 32 work-hours/month</li>
+                        <li>✓ Boosted forecasting accuracy 20%</li>
+                    </ul>
+                    <p class="text-sm mt-sm" style="color: var(--accent); font-weight: 500;">Click to view details →</p>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+            <!-- Project 2 -->
+            <div class="bento-card bento-col-4 reveal-anim delay-2 project-card" style="cursor: pointer;"
+                 data-title="Customer Churn Prediction"
+                 data-badge="Marketing Analytics"
+                 data-problem="The app's churn rate was rising by 5% monthly with no identifiable cause."
+                 data-solution="Conducted behavioral correlation analysis and developed a predictive churn model."
+                 data-results="&lt;ul&gt;&lt;li&gt;Identified critical friction points within the checkout process.&lt;/li&gt;&lt;li&gt;Reduced churn by 15% through targeted, data-driven retention campaigns.&lt;/li&gt;&lt;li&gt;Successfully mapped the profile of the most loyal user segments.&lt;/li&gt;&lt;/ul&gt;">
+                <div class="card-content">
+                    <span class="badge">Marketing Analytics</span>
+                    <h3>Customer Churn Prediction</h3>
+                    <p class="mt-sm text-sm">Behavioral correlation analysis & predictive churn modeling.</p>
+                    <ul class="result-list mt-auto text-sm">
+                        <li>✓ Reduced churn by 15%</li>
+                        <li>✓ Mapped loyal user profiles</li>
+                    </ul>
+                    <p class="text-sm mt-sm" style="color: var(--accent); font-weight: 500;">Click to view details →</p>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+            <!-- Project 3 -->
+            <div class="bento-card bento-col-4 reveal-anim delay-3 project-card" style="cursor: pointer;"
+                 data-title="Smart Inventory Optimization"
+                 data-badge="Retail Analytics"
+                 data-problem="Excess 'dead stock' was tying up capital and warehouse space for months."
+                 data-solution="Implemented Moving Average analysis and seasonal demand forecasting models."
+                 data-results="&lt;ul&gt;&lt;li&gt;Decreased dead stock by 25%.&lt;/li&gt;&lt;li&gt;Significantly improved working capital turnover.&lt;/li&gt;&lt;li&gt;Optimized logistical costs across all branch locations.&lt;/li&gt;&lt;/ul&gt;">
+                <div class="card-content">
+                    <span class="badge">Retail Analytics</span>
+                    <h3>Smart Inventory Optimization</h3>
+                    <p class="mt-sm text-sm">Moving Average analysis & seasonal demand forecasting.</p>
+                    <ul class="result-list mt-auto text-sm">
+                        <li>✓ Decreased dead stock by 25%</li>
+                        <li>✓ Optimized logistical costs</li>
+                    </ul>
+                    <p class="text-sm mt-sm" style="color: var(--accent); font-weight: 500;">Click to view details →</p>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+        </section>
+
+        <!-- Work Experience -->
+        <h2 class="section-title reveal-anim">Work Experience</h2>
+        <section class="experience-list reveal-anim delay-1 section-mb">
+
+            <div class="exp-item bento-card">
+                <div class="card-content">
+                    <div class="exp-header">
+                        <h3>PT Dunia Market Research</h3>
+                        <span class="exp-date">May 2025 – Present</span>
+                    </div>
+                    <h4 class="exp-role">Data Mining Engineer</h4>
+                    <p class="exp-location">Denpasar, Bali, Indonesia</p>
+                    <ul class="exp-bullets text-sm mt-sm">
+                        <li>Manage data mining from websites daily (>1,000 data/day).</li>
+                        <li>Build automated scraping systems using Python, Selenium, PlayWright.</li>
+                        <li>Increase data collection efficiency.</li>
+                    </ul>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+
+            <div class="exp-item bento-card">
+                <div class="card-content">
+                    <div class="exp-header">
+                        <h3>Movement Art</h3>
+                        <span class="exp-date">Sep 2024 – Present</span>
+                    </div>
+                    <h4 class="exp-role">Chief Executive Officer</h4>
+                    <p class="exp-location">Bogor, West Java, Indonesia</p>
+                    <ul class="exp-bullets text-sm mt-sm">
+                        <li>Develop long-term plans & establish strategic partnerships (hospitals, insurance).</li>
+                        <li>Manage external communications & staff efficiency.</li>
+                    </ul>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+
+            <div class="exp-item bento-card">
+                <div class="card-content">
+                    <div class="exp-header">
+                        <h3>FHI360 – EpiC</h3>
+                        <span class="exp-date">Oct 2023 – Mar 2025</span>
+                    </div>
+                    <h4 class="exp-role">Consultant and Helpdesk</h4>
+                    <p class="exp-location">South Jakarta, Indonesia</p>
+                    <ul class="exp-bullets text-sm mt-sm">
+                        <li>Assist Ministry of Health in HIV-infectious disease prevention apps.</li>
+                        <li>Conduct data analysis & constraint resolution for health services across Indonesia.</li>
+                    </ul>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+
+            <div class="exp-item bento-card">
+                <div class="card-content">
+                    <div class="exp-header">
+                        <h3>PT Cellmech International Indonesia</h3>
+                        <span class="exp-date">Sep 2022 – Sep 2023</span>
+                    </div>
+                    <h4 class="exp-role">Admin PPIC and Finishing</h4>
+                    <p class="exp-location">South Cikarang, Indonesia</p>
+                    <ul class="exp-bullets text-sm mt-sm">
+                        <li>Manage warehouse inventory via ERP & WMS systems.</li>
+                        <li>Create delivery plans & barcode scanning.</li>
+                    </ul>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+
+        </section>
+
+        <!-- Testimonials -->
+        <h2 class="section-title reveal-anim">Testimonials</h2>
+        <section class="bento-grid section-mb">
+            <div class="bento-card bento-col-4 reveal-anim delay-1 quote-card">
+                <div class="card-content">
+                    <p class="quote">"Rizky's analysis empowered us to optimize our advertising spend, saving hundreds
+                        of millions in the process."</p>
+                    <p class="quote-author">— Sarah Wijaya, Marketing Manager</p>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+            <div class="bento-card bento-col-4 reveal-anim delay-2 quote-card">
+                <div class="card-content">
+                    <p class="quote">"Rizky has a rare gift for making complex data easy to digest for non-technical
+                        stakeholders."</p>
+                    <p class="quote-author">— Toni Starko, Director of Sales</p>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+            <div class="bento-card bento-col-4 reveal-anim delay-3 quote-card">
+                <div class="card-content">
+                    <p class="quote">"The insights from Rizky’s reports have become the cornerstone of our new branch
+                        expansion strategy."</p>
+                    <p class="quote-author">— Linda Kusum, CFO</p>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Project Modal -->
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-content bento-card">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <span class="badge" id="modalBadge"></span>
+            <h2 id="modalTitle">Project Title</h2>
+            
+            <div class="modal-section">
+                <h3>The Problem</h3>
+                <p id="modalProblem"></p>
+            </div>
+            
+            <div class="modal-section">
+                <h3>The Solution</h3>
+                <p id="modalSolution"></p>
+            </div>
+            
+            <div class="modal-section">
+                <h3>Results</h3>
+                <div id="modalResults" class="modal-results"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
